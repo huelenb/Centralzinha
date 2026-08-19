@@ -1,0 +1,346 @@
+{
+  "versao": 2,
+  "exportadoEm": "2026-08-18T21:09:59.170Z",
+  "cursos": [
+    {
+      "curso": "Design Gráfico — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Administração — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 189,00 por R$ 122,85/mês"
+    },
+    {
+      "curso": "Administração Pública — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Análise de Sistemas — Tecnólogo (5 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Ciências Contábeis — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 189,00 por R$ 122,85/mês"
+    },
+    {
+      "curso": "Ciência da Computação — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 189,00 por R$ 122,85/mês"
+    },
+    {
+      "curso": "Jornalismo — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 189,00 por R$ 122,85/mês"
+    },
+    {
+      "curso": "Mídias Sociais Digitais — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Gestão Pública — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Gestão Comercial — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Gestão Financeira — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Gestão de Logística — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Gestão de Marketing — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Gestão de Recursos Humanos — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Segurança Privada — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Processos Gerenciais — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Gestão da Qualidade — Tecnólogo (4 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Engenharia de Software — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 189,00 por R$ 122,85/mês"
+    },
+    {
+      "curso": "Tecnologia da Informação — Tecnólogo (5 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "EAD",
+      "valor": "De R$ 169,00 por R$ 109,85/mês"
+    },
+    {
+      "curso": "Biomedicina — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Engenharia de Produção — Bacharelado (10 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Estética e Cosmética — Tecnólogo (5 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Farmácia — Bacharelado (10 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Fisioterapia — Bacharelado (10 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Nutrição — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Gestão Hospitalar — Tecnólogo (6 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Terapia Ocupacional — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Serviço Social — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Pedagogia — Licenciatura (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Educação Física — Bacharelado (8 sem.)",
+      "instituicao": "UNIGRANDE",
+      "modalidade": "Flex",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Administração (Manhã 08:00) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 219,00 por R$ 142,35/mês"
+    },
+    {
+      "curso": "Administração (Tarde 15:10) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 179,00 por R$ 143,20/mês"
+    },
+    {
+      "curso": "Administração (Noite 19:40) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 289,00 por R$ 144,50/mês"
+    },
+    {
+      "curso": "Ciências Contábeis (Tarde 15:10) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 179,00 por R$ 134,25/mês"
+    },
+    {
+      "curso": "Ciências Contábeis (Noite 20:50) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 239,00 por R$ 143,40/mês"
+    },
+    {
+      "curso": "Educação Física (Manhã 09:10) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 219,00 por R$ 153,40/mês"
+    },
+    {
+      "curso": "Educação Física (Tarde 14:00) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 179,00 por R$ 152,15/mês"
+    },
+    {
+      "curso": "Educação Física (Noite 18:30) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 289,00 por R$ 158,95/mês"
+    },
+    {
+      "curso": "Engenharia Civil (Noite 19:40) — 10 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 329,00 por R$ 164,50/mês"
+    },
+    {
+      "curso": "Pedagogia (Manhã 09:10) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 209,00 por R$ 146,30/mês"
+    },
+    {
+      "curso": "Pedagogia (Tarde 15:10) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 189,00 por R$ 141,75/mês"
+    },
+    {
+      "curso": "Pedagogia (Noite 20:50) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 289,00 por R$ 144,50/mês"
+    },
+    {
+      "curso": "Serviço Social (Tarde 14:00) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 249,00 por R$ 136,95/mês"
+    },
+    {
+      "curso": "Serviço Social (Noite 19:40) — 8 sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 299,00 por R$ 149,50/mês"
+    },
+    {
+      "curso": "Tec. em Análise e Desenv. de Sistemas (Noite 18:30) — 4º sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 229,00 por R$ 137,40/mês"
+    },
+    {
+      "curso": "Tec. em Gestão de Recursos Humanos (Noite 19:40) — 4º sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 229,00 por R$ 137,40/mês"
+    },
+    {
+      "curso": "Tec. em Logística (Noite 19:40) — 4º sem.",
+      "instituicao": "UNIP",
+      "modalidade": "Semipresencial",
+      "valor": "De R$ 229,00 por R$ 137,40/mês"
+    },
+    {
+      "curso": "Enfermagem — Bacharelado (8 sem. / 48 meses)",
+      "instituicao": "FAPAN",
+      "modalidade": "Presencial",
+      "valor": "De R$ 837,14 por R$ 493,91/mês"
+    },
+    {
+      "curso": "Direito — Bacharelado (10 sem. / 60 meses)",
+      "instituicao": "FAPAN",
+      "modalidade": "Presencial",
+      "valor": "De R$ 757,57 por R$ 545,45/mês"
+    },
+    {
+      "curso": "Fisioterapia — Bacharelado (8 sem. / 48 meses)",
+      "instituicao": "FAPEN",
+      "modalidade": "Presencial",
+      "valor": "De R$ 650,27 por R$ 617,76/mês"
+    },
+    {
+      "curso": "Ciência da Computação — Bacharelado (8 sem. / 48 meses)",
+      "instituicao": "FAPAN",
+      "modalidade": "Presencial",
+      "valor": "De R$ 446,00 por R$ 173,94/mês"
+    },
+    {
+      "curso": "Estética e Cosmética — Graduação Tecnológica (5 sem. / 36 meses)",
+      "instituicao": "FAPAN",
+      "modalidade": "Presencial",
+      "valor": "De R$ 446,00 por R$ 173,94/mês"
+    }
+  ],
+  "datas": [
+    {
+      "data": "14/08/2026",
+      "palavras": [
+        "rematricula"
+      ],
+      "resposta": "",
+      "titulo": "Fim da Rematrícula"
+    },
+    {
+      "data": "14/08/2026",
+      "palavras": [
+        "periodo",
+        "trancamento"
+      ],
+      "resposta": "",
+      "titulo": "Fim do período de Trancamento"
+    },
+    {
+      "data": "21/08/2026",
+      "palavras": [
+        "matriculas",
+        "final"
+      ],
+      "resposta": "",
+      "titulo": "Matrículas final"
+    }
+  ]
+}
